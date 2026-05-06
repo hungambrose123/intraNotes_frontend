@@ -15,7 +15,8 @@ function DashFooter() {
     }
 
   return (
-    <footer className='dash-footer'>
+    <footer className='dash-footer w-full px-4 py-5 border-t-4 border-white/70 bg-black/70 flex gap-2 text-xl'>
+        {goHomeButton}
         <p>Current user: John Doe</p>
         <p>Status: Active </p>
     </footer>

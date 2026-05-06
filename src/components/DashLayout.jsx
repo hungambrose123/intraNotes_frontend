@@ -5,13 +5,13 @@ import DashFooter from "./DashFooter";
 
 function DashLayout() {
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
     <DashHeader />
-    <div className="dash-container">
+    <div className="dash-container grow px-2 py-1">
       <Outlet />
     </div>
     <DashFooter />
-    </>
+    </div>
   );
 }
 
